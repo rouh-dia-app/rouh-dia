@@ -1,0 +1,17 @@
+apply plugin: 'com.android.application'
+repositories { google(); mavenCentral() }
+android {
+    compileSdk 33
+    defaultConfig {
+        applicationId "com.almushaf.app"
+        minSdk 24
+        targetSdk 33
+        versionCode 36
+        versionName "1.35"
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

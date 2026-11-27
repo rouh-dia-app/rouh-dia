@@ -1,0 +1,10 @@
+*.keystore
+*.jks
+local.properties
+.gradle/
+build/
+*.apk
+*.idsig
+app/src/main/assets/www/fonts/
+app/src/main/res/raw/ruqyah.mp3
+app/src/main/assets/www/sisters.jpg
